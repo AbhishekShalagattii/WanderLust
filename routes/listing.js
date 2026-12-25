@@ -15,12 +15,13 @@ const upload = multer({storage});
 router
     .route("/")
     .get(wrapAsync(listingController.index))
-    // .post(isLoggedIn,
-    //     validateListing,
-    //     wrapAsync(listingController.createListing));
-    .post(upload.single('listing[image][url]'),(req,res) =>{
-        res.send(req.file);
-    })
+    .post(
+        isLoggedIn,
+        upload.single('listing[image][url]'),
+        validateListing,
+        wrapAsync(listingController.createListing)
+    );
+
 
 //New Route
 router.get("/new", isLoggedIn, listingController.renderNewForm)
@@ -30,6 +31,7 @@ router.route("/:id")
     .put(
         isLoggedIn,
         isOwner,
+        upload.single('listing[image][url]'),
         validateListing,
         wrapAsync(listingController.updateListing))
     .delete(

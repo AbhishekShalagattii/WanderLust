@@ -25,8 +25,9 @@
 
                 <div class="mb-3">
                     <label for="image" class="form-label">Upload Listing Image</label>
-                    <input name="listing[image][url]" type="file" placeholder="Enter image URL/link" class="form-control"
-                        id="image">
+                    <input name="listing[image][url]" type="file" placeholder="Add you img file here" class="form-control" id="image" required>
+                    <div class="valid-feedback">Looks Good!</div>
+                    <div class="invalid-feedback">Needs your attention(Add a image)</div>
                 </div>
 
                 <div class="row">

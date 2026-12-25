@@ -1,60 +1,56 @@
-
-body{
-  font-family: "Plus Jakarta Sans", sans-serif !important;
-  font-optical-sizing: auto;
-  /* font-weight:;
+body {
+    font-family: "Plus Jakarta Sans", sans-serif !important;
+    font-optical-sizing: auto;
+    /* font-weight:;
   font-style:; */
-  display: flex;
-  flex-direction: column ;
-  min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
-.container
-{
+.container {
     flex: 1;
 }
 
-.navbar
-{
+.navbar {
     height: 5rem;
     background-color: white;
 }
 
-.fa-archway
-{
+.fa-archway {
     color: #fe424d;
     font-size: 2rem;
 }
-.nav-link
-{
+
+.nav-link {
     color: #222222 !important;
 }
-.f-info-links a
-{
+
+.f-info-links a {
     text-decoration: none;
     color: #222222;
 }
-.f-info-links a:hover
-{
+
+.f-info-links a:hover {
     text-decoration: underline;
 }
 
-.f-info-links,.f-info-socials,.f-info-brand
-{
+.f-info-links,
+.f-info-socials,
+.f-info-brand {
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.f-info-socials i{
-    font-size: 1.3rem ;
+.f-info-socials i {
+    font-size: 1.3rem;
     margin-right: 1rem;
 }
 
 
-.f-info
-{
+.f-info {
     text-align: center;
     height: 8rem;
     background-color: #ebebeb;
@@ -65,72 +61,68 @@ body{
 }
 
 /* cards */
-.listing-card
-{
+.listing-card {
     border: none !important;
     margin-bottom: 3rem;
 }
 
-.card-img-top{
-    border-radius: 1rem !important ;
+.card-img-top {
+    border-radius: 1rem !important;
     width: 100% !important;
     object-fit: cover !important;
 }
 
-.card-body{
+.card-body {
     padding: 0 !important;
 }
 
-.card-text 
-{ 
+.card-text {
     font-weight: 400 !important;
 }
 
-.listing-link
-{
+.listing-link {
     text-decoration: none;
 }
 
 /* card effect */
-.card-img-overlay
-{
+.card-img-overlay {
     opacity: 0;
 }
 
-.card-img-overlay:hover
-{
+.card-img-overlay:hover {
     opacity: 0.2;
     background-color: white;
 }
 
 /* New page */
-.add-btn 
-{
+.add-btn {
     background-color: #fe424d !important;
     border: none !important;
 }
 
 /* Edit Page */
-.edit-btn
-{
+.edit-btn {
     background-color: #fe424d !important;
     border: none !important;
 
 }
 
 /* Show page */
-.show-img
-{
+.show-img {
     height: 40vh;
 }
 
-.btns
-{
+.btns {
     display: flex;
 }
 
-.show-card
-{
+.show-card {
     padding-left: 0;
     padding-right: 0;
+}
+
+/* Map */
+#map {
+    height: 400px;
+    width: 100vh;
 }

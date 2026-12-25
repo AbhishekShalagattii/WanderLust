@@ -4,7 +4,8 @@
         <div class="col-8 offset-2">
 
             <h3 class="">Edit Your listing</h3>
-            <form method="post" action="/listings/<%=listing._id%>?_method=PUT" class="needs-validation" novalidate>
+            <form method="post" action="/listings/<%=listing._id%>?_method=PUT" class="needs-validation" novalidate
+            enctype="multipart/form-data">
 
                 <div class="mb-3 mt-3">
                     <label for="title" class="form-label">Title</label>
@@ -22,12 +23,16 @@
                     <div class="invalid-feedback">Please add a small description</div>
                 </div>
 
+                <div class="mb-3 card col-6  show-card listing-card">
+                    <p><i><u>Original/Previous image</i></u></p>
+                    <img src="<%= originalImageUrl %>" alt="NA">
+                </div>
+
                 <div class="mb-3">
-                    <label for="image" class="form-label">Image URL</label>
-                    <input name="listing[image][url]" class="form-control" id="image" type="text"
-                        value="<%=listing.image.url%>" required>
+                    <label for="image" class="form-label">Upload New Image</label>
+                    <input name="listing[image][url]" class="form-control" id="image" type="file"
+                        value="<%=listing.image.url%>">
                     <div class="valid-feedback">Looks Good!</div>
-                    <div class="invalid-feedback">Please add new url or keep the default url!</div>
                 </div>
 
                 <div class="row">
