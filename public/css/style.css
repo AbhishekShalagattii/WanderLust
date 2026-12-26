@@ -1,8 +1,11 @@
+
+/* =========================================
+   1. GLOBAL STYLES
+========================================= */
+
 body {
     font-family: "Plus Jakarta Sans", sans-serif !important;
     font-optical-sizing: auto;
-    /* font-weight:;
-  font-style:; */
     display: flex;
     flex-direction: column;
     min-height: 100vh;
@@ -12,8 +15,14 @@ body {
     flex: 1;
 }
 
+
+/* =========================================
+   2. NAVBAR
+========================================= */
+
 .navbar {
-    height: 5rem;
+    min-height: 5rem;
+    height: auto;
     background-color: white;
 }
 
@@ -26,13 +35,19 @@ body {
     color: #222222 !important;
 }
 
-.f-info-links a {
-    text-decoration: none;
-    color: #222222;
-}
 
-.f-info-links a:hover {
-    text-decoration: underline;
+/* =========================================
+   3. FOOTER
+========================================= */
+
+.f-info {
+    text-align: center;
+    height: 8rem;
+    background-color: #ebebeb;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
 }
 
 .f-info-links,
@@ -44,23 +59,25 @@ body {
     justify-content: center;
 }
 
+.f-info-links a {
+    text-decoration: none;
+    color: #222222;
+}
+
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+
 .f-info-socials i {
     font-size: 1.3rem;
     margin-right: 1rem;
 }
 
 
-.f-info {
-    text-align: center;
-    height: 8rem;
-    background-color: #ebebeb;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: space-evenly;
-}
+/* =========================================
+   4. LISTING CARDS
+========================================= */
 
-/* cards */
 .listing-card {
     border: none !important;
     margin-bottom: 3rem;
@@ -84,7 +101,9 @@ body {
     text-decoration: none;
 }
 
-/* card effect */
+
+/* Listing card hover effect */
+
 .card-img-overlay {
     opacity: 0;
 }
@@ -94,20 +113,31 @@ body {
     background-color: white;
 }
 
-/* New page */
+
+/* =========================================
+   5. NEW LISTING PAGE
+========================================= */
+
 .add-btn {
     background-color: #fe424d !important;
     border: none !important;
 }
 
-/* Edit Page */
+
+/* =========================================
+   6. EDIT LISTING PAGE
+========================================= */
+
 .edit-btn {
     background-color: #fe424d !important;
     border: none !important;
-
 }
 
-/* Show page */
+
+/* =========================================
+   7. SHOW LISTING PAGE
+========================================= */
+
 .show-img {
     height: 40vh;
 }
@@ -121,8 +151,24 @@ body {
     padding-right: 0;
 }
 
-/* Map */
+
+/* =========================================
+   8. MAP
+========================================= */
+
 #map {
     height: 400px;
-    width: 100vh;
+    width: 100%;
+}
+
+
+/* =========================================
+   9. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 767px) {
+    .navbar-collapse {
+        background-color: lightgray;
+        padding: 1rem;
+    }
 }

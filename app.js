@@ -58,9 +58,9 @@ const sessionOptions = {
     },
 };
 
-app.get("/", (req, res) => {
-    res.send("This is Root Here");
-});
+// app.get("/", (req, res) => {
+//     res.send("This is Root Here");
+// });
 
 app.use(session(sessionOptions));
 app.use(flash());
